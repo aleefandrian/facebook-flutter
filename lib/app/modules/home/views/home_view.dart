@@ -1,7 +1,6 @@
 import 'package:facebook/app/routes/app_pages.dart';
 import 'package:facebook/app/theme/app_colors.dart';
-import 'package:material_ui/material_ui.dart';
-
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 import '../controllers/home_controller.dart';
@@ -12,15 +11,13 @@ class HomeView extends GetView<HomeController> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('HomeView'), centerTitle: true),
-      body: Center(
+      body: Container(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             ElevatedButton(
               onPressed: () {
-                Get.toNamed(
-                  Routes.LOGIN,
-                ); 
+                Get.toNamed(Routes.LOGIN);
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: AppColors.primary,

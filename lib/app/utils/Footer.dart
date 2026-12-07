@@ -1,6 +1,5 @@
 import 'package:facebook/app/theme/app_colors.dart';
-import 'package:material_ui/material_ui.dart';
-
+import 'package:flutter/material.dart';
 
 class Footer extends StatelessWidget {
   const Footer({super.key});
@@ -11,7 +10,6 @@ class Footer extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 24),
       decoration: const BoxDecoration(
-        color: AppColors.surface,
         border: Border(top: BorderSide(color: AppColors.divider, width: 1)),
       ),
       child: Center(
@@ -25,21 +23,19 @@ class Footer extends StatelessWidget {
                 runSpacing: 8,
                 children: [
                   Text(
+                    "English (US)",
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                    ),
+                  ),
+                  Text(
                     "Bahasa Indonesia",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
-                  Text(
-                    "English (UK)",
-                    style: TextStyle(
-                      color: AppColors.textSecondary,
-                      fontSize: 12,
-                    ),
-                  ),
-
                   Text(
                     "Basa Jawa",
                     style: TextStyle(
@@ -47,7 +43,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Bahasa Melayu",
                     style: TextStyle(
@@ -55,15 +50,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
-                  Text(
-                    "Bahasa Melayu",
-                    style: TextStyle(
-                      color: AppColors.textSecondary,
-                      fontSize: 12,
-                    ),
-                  ),
-
                   Text(
                     "日本語",
                     style: TextStyle(
@@ -71,7 +57,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "العربية",
                     style: TextStyle(
@@ -79,7 +64,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Français (France)",
                     style: TextStyle(
@@ -87,9 +71,15 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Bahasa lainnya...",
+                    "Español",
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                    ),
+                  ),
+                  Text(
+                    "More languages...",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
@@ -103,21 +93,19 @@ class Footer extends StatelessWidget {
                 runSpacing: 8,
                 children: [
                   Text(
-                    "Daftar",
+                    "Sign Up",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Masuk",
+                    "Log In",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Messenger",
                     style: TextStyle(
@@ -125,7 +113,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Facebook Lite",
                     style: TextStyle(
@@ -133,7 +120,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Video",
                     style: TextStyle(
@@ -141,7 +127,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Meta Pay",
                     style: TextStyle(
@@ -149,7 +134,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Meta Store",
                     style: TextStyle(
@@ -157,7 +141,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Meta Quest",
                     style: TextStyle(
@@ -165,7 +148,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Ray-Ban Meta",
                     style: TextStyle(
@@ -173,7 +155,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Meta AI",
                     style: TextStyle(
@@ -181,7 +162,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Muse",
                     style: TextStyle(
@@ -189,7 +169,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Instagram",
                     style: TextStyle(
@@ -197,7 +176,6 @@ class Footer extends StatelessWidget {
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
                     "Threads",
                     style: TextStyle(
@@ -208,85 +186,75 @@ class Footer extends StatelessWidget {
                 ],
               ),
               SizedBox(height: 16),
-
               Wrap(
                 spacing: 16,
                 runSpacing: 8,
                 children: [
                   Text(
-                    "Kebijakan Privasi",
+                    "Privacy Policy",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Pusat Privasi",
+                    "Privacy Center",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Meta di Indonesia",
+                    "About",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Tentang",
+                    "Create ad",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Buat Halaman",
+                    "Create Page",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Developer",
+                    "Developers",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Karier",
+                    "Careers",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Cookie",
+                    "Cookies",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Pilihan Iklan",
+                    "Ad choices",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Ketentuan",
+                    "Terms",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
@@ -294,22 +262,20 @@ class Footer extends StatelessWidget {
                   ),
                 ],
               ),
-
               SizedBox(height: 16),
               Wrap(
                 spacing: 16,
                 runSpacing: 8,
                 children: [
                   Text(
-                    "Bantuan",
+                    "Help",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                     ),
                   ),
-
                   Text(
-                    "Pengunggahan Kontak & Non-Pengguna",
+                    "Contact Uploading & Non-Users",
                     style: TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,

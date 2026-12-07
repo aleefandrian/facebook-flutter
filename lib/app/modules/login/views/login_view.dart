@@ -2,13 +2,13 @@ import 'package:facebook/app/routes/app_pages.dart';
 import 'package:facebook/app/theme/app_colors.dart';
 import 'package:facebook/app/utils/Footer.dart';
 import 'package:flutter/material.dart';
-
 import 'package:get/get.dart';
 
 import '../controllers/login_controller.dart';
 
 class LoginView extends GetView<LoginController> {
   const LoginView({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -42,21 +42,20 @@ class LoginView extends GetView<LoginController> {
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              Text(
-                                "Login di ponsel Anda?",
+                              const Text(
+                                "Logged in on your phone?",
                                 style: TextStyle(
                                   color: AppColors.textOnPrimary,
                                   fontSize: 18,
                                   fontWeight: FontWeight.bold,
                                 ),
                               ),
-                              SizedBox(height: 16),
+                              const SizedBox(height: 16),
                               Container(
                                 width: 200,
                                 height: 200,
-
                                 decoration: BoxDecoration(
-                                  color: AppColors.background,
+                                  color: AppColors.surface,
                                   borderRadius: BorderRadius.circular(24),
                                 ),
                                 child: Image.asset(
@@ -64,30 +63,30 @@ class LoginView extends GetView<LoginController> {
                                   fit: BoxFit.contain,
                                 ),
                               ),
-                              SizedBox(height: 16),
-                              Text(
-                                "Pindai kode QR dengan",
+                              const SizedBox(height: 16),
+                              const Text(
+                                "Scan the QR code with your",
                                 style: TextStyle(
                                   color: AppColors.textOnPrimary,
                                   fontSize: 12,
                                 ),
                               ),
-                              Text(
-                                "kamera telepon Anda dan masukkan kode ini.",
+                              const Text(
+                                "phone's camera and enter this code",
                                 style: TextStyle(
                                   color: AppColors.textOnPrimary,
                                   fontSize: 12,
                                 ),
                               ),
-                              Text(
-                                "masukkan kode ini.",
+                              const Text(
+                                "to log in.",
                                 style: TextStyle(
                                   color: AppColors.textOnPrimary,
                                   fontSize: 12,
                                 ),
                               ),
-                              SizedBox(height: 8),
-                              Text(
+                              const SizedBox(height: 8),
+                              const Text(
                                 "BZL-MGC-LHKY",
                                 style: TextStyle(
                                   color: AppColors.textOnPrimary,
@@ -104,7 +103,7 @@ class LoginView extends GetView<LoginController> {
                     flex: 35,
                     child: Container(
                       decoration: BoxDecoration(
-                        color: AppColors.surface,
+                        color: AppColors.background,
                         border: Border.all(
                           color: AppColors.textSecondary,
                           width: 1,
@@ -136,7 +135,7 @@ class LoginView extends GetView<LoginController> {
                                 padding: const EdgeInsets.all(32),
                                 child: ConstrainedBox(
                                   constraints: const BoxConstraints(
-                                    maxWidth: 400,
+                                    maxWidth: 600,
                                   ),
                                   child: Column(
                                     mainAxisSize: MainAxisSize.min,
@@ -155,19 +154,18 @@ class LoginView extends GetView<LoginController> {
                                         ),
                                         const SizedBox(height: 24),
                                       ],
-
-                                      Text(
-                                        "Login ke Facebook",
+                                      const Text(
+                                        "Log in to Facebook",
                                         style: TextStyle(
                                           color: AppColors.textPrimary,
                                           fontSize: 18,
                                           fontWeight: FontWeight.bold,
                                         ),
                                       ),
-                                      SizedBox(height: 24),
+                                      const SizedBox(height: 24),
                                       TextField(
                                         decoration: InputDecoration(
-                                          labelText: 'Email atau Nomor Ponsel',
+                                          labelText: 'Email or mobile number',
                                           hintStyle: const TextStyle(
                                             color: AppColors.textSecondary,
                                             fontSize: 14,
@@ -193,7 +191,6 @@ class LoginView extends GetView<LoginController> {
                                               width: 1,
                                             ),
                                           ),
-
                                           focusedBorder: OutlineInputBorder(
                                             borderRadius: BorderRadius.circular(
                                               8,
@@ -205,11 +202,11 @@ class LoginView extends GetView<LoginController> {
                                           ),
                                         ),
                                       ),
-                                      SizedBox(height: 16),
+                                      const SizedBox(height: 16),
                                       TextField(
                                         obscureText: true,
                                         decoration: InputDecoration(
-                                          labelText: 'Kata Sandi',
+                                          labelText: 'Password',
                                           hintStyle: const TextStyle(
                                             color: AppColors.textSecondary,
                                             fontSize: 14,
@@ -235,7 +232,6 @@ class LoginView extends GetView<LoginController> {
                                               width: 1,
                                             ),
                                           ),
-
                                           focusedBorder: OutlineInputBorder(
                                             borderRadius: BorderRadius.circular(
                                               8,
@@ -247,7 +243,7 @@ class LoginView extends GetView<LoginController> {
                                           ),
                                         ),
                                       ),
-                                      SizedBox(height: 24),
+                                      const SizedBox(height: 24),
                                       ElevatedButton(
                                         onPressed: () {
                                           Get.toNamed(Routes.HOME);
@@ -267,15 +263,15 @@ class LoginView extends GetView<LoginController> {
                                             ),
                                           ),
                                         ),
-                                        child: const Text("Login"),
+                                        child: const Text("Log In"),
                                       ),
-                                      SizedBox(height: 8),
+                                      const SizedBox(height: 8),
                                       ElevatedButton(
                                         onPressed: () {
                                           Get.toNamed(Routes.FORGOT_PASSWORD);
                                         },
                                         style: ElevatedButton.styleFrom(
-                                          backgroundColor: AppColors.surface,
+                                          backgroundColor: AppColors.background,
                                           foregroundColor:
                                               AppColors.textPrimary,
                                           minimumSize: const Size(
@@ -292,15 +288,15 @@ class LoginView extends GetView<LoginController> {
                                             ),
                                           ),
                                         ),
-                                        child: const Text("Lupa Kata Sandi"),
+                                        child: const Text("Forgot password?"),
                                       ),
-                                      SizedBox(height: 48),
+                                      const SizedBox(height: 48),
                                       ElevatedButton(
                                         onPressed: () {
                                           Get.toNamed(Routes.REGISTER);
                                         },
                                         style: ElevatedButton.styleFrom(
-                                          backgroundColor: AppColors.surface,
+                                          backgroundColor: AppColors.background,
                                           foregroundColor:
                                               AppColors.textPrimary,
                                           minimumSize: const Size(
@@ -320,14 +316,14 @@ class LoginView extends GetView<LoginController> {
                                             ),
                                           ),
                                         ),
-                                        child: Text(
-                                          "Buat Akun Baru",
+                                        child: const Text(
+                                          "Create new account",
                                           style: TextStyle(
                                             color: AppColors.primary,
                                           ),
                                         ),
                                       ),
-                                      SizedBox(height: 24),
+                                      const SizedBox(height: 24),
                                       Image.asset(
                                         "assets/images/meta.webp",
                                         height: 16,
@@ -346,7 +342,6 @@ class LoginView extends GetView<LoginController> {
                 ],
               ),
             ),
-
             Footer(),
           ],
         ),
